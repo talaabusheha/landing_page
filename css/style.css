@@ -1,0 +1,513 @@
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    
+    a {
+        text-decoration: none;
+        color: black;
+    }
+    
+    #mainheader .container {
+        padding-top: 50px;
+        width: 80%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    #mainheader .container nav ul li {
+        display: inline-block;
+        padding: 0 15px;
+        text-transform: uppercase;
+    }
+    
+    #mainheader img {
+        height: 20px;
+        width: 20px;
+    }
+    
+    a.active {
+        color: rgb(72, 179, 143);
+    }
+    
+    #hero {
+        background-image: url(../images/backgrounf-sectionhero.jpg);
+        height: 100vh;
+        object-fit: cover;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    
+    #hero .container {
+        width: 80%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+    }
+    
+    #hero .container .rdiv {
+        padding-top: 120px;
+        color: white;
+    }
+    
+    #hero .container .rdiv h3 {
+        font-size: 40px;
+        width: 350px;
+    }
+    
+    #hero .container .rdiv p {
+        padding-top: 15px;
+    }
+    /* #hero .container .rdiv button {
+    border: none;
+    height: 30px;
+    width: 100px;
+    margin-top: 15px;
+    border-radius: 5px;
+    } */
+    
+    .btn1 {
+        background-color: rgb(255, 255, 255);
+        margin-right: 15px;
+        border: none;
+        height: 30px;
+        width: 100px;
+        margin-top: 15px;
+        border-radius: 5px;
+    }
+    
+    .btn2 {
+        background-color: rgb(30, 227, 161);
+        border: none;
+        height: 30px;
+        width: 100px;
+        margin-top: 15px;
+        border-radius: 5px;
+    }
+    
+    #hero .container .ldiv {
+        background-color: rgb(255, 255, 255);
+        height: 300px;
+        width: 500px;
+        margin: 100px;
+        padding: 20px 30px;
+        border-radius: 5px;
+    }
+    
+    #hero .container .ldiv div {
+        margin-bottom: 15px;
+    }
+    
+    #hero .container .ldiv h5 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    
+    #hero .container form .one input {
+        height: 35px;
+        width: 100%;
+        border: 1px solid grey;
+        border-radius: 5px;
+        padding-left: 15px;
+    }
+    
+    #hero .container .ldiv .check p {
+        padding-left: 10px;
+    }
+    
+    #hero .container .ldiv .check {
+        display: flex;
+        font-size: 10px;
+    }
+    
+    #hero .container .ldiv button {
+        width: 100%;
+        height: 30px;
+        background-color: rgb(30, 227, 161);
+        border: none;
+        border-radius: 5px;
+    }
+    
+    #cards {
+        background-color: black;
+        padding-top: 80px;
+        padding-bottom: 80px;
+        color: white;
+    }
+    
+    #cards img {
+        background-color: rgb(30, 227, 161);
+        border-radius: 50%;
+        margin-bottom: 20px;
+        height: 45px;
+        width: 45px;
+    }
+    
+    #cards .container {
+        margin: 0 auto;
+        width: 80%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+    }
+    
+    #cards .container div {
+        width: calc(100%/4);
+        padding: 15px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        border-radius: 20px;
+        background-color: #111;
+        /* خلفية داكنة */
+    }
+    
+    #cards .container div h4 {
+        padding-bottom: 20px;
+        font-size: 25px;
+    }
+    
+    #strong_man {
+        background-color: #111;
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+    
+    #strong_man .continer {
+        width: 80%;
+        margin: 0 auto;
+        display: flex;
+        gap: 40px
+    }
+    
+    #strong_man .continer div {
+        width: calc(100%/2);
+    }
+    
+    #strong_man .continer h3 {
+        font-size: 36px;
+        margin-bottom: 25px;
+        color: white;
+    }
+    
+    #strong_man .continer p {
+        font-size: 18px;
+        color: #b7b7b7;
+    }
+    
+    #strong_man .continer img {
+        max-width: 100%;
+        object-fit: cover;
+        height: 100%;
+        border-radius: 15px;
+    }
+    
+    #number {
+        padding-top: 50px;
+        padding-bottom: 50px;
+        background-color: black;
+    }
+    
+    #number .contier {
+        width: 80%;
+        margin: 0 auto;
+        text-align: center;
+        margin-bottom: 20px;
+        color: white;
+    }
+    
+    #number .contier .perents {
+        display: flex;
+        color: white;
+        padding-top: 50px;
+        gap: 15px;
+    }
+    
+    #number .contier h3 {
+        font-size: 30px;
+    }
+    
+    #number .contier p {
+        color: #b7b7b7
+    }
+    
+    #strong-man2 {
+        background-color: #111;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    
+    #strong-man2 .continer {
+        width: 80%;
+        margin: 0 auto;
+        display: flex;
+        gap: 20px;
+    }
+    
+    #strong-man2 .continer div {
+        width: calc(100%/2);
+    }
+    
+    #strong-man2 .continer .rdiv img {
+        max-width: 100%;
+        object-fit: cover;
+        height: 100%;
+        border-radius: 15px;
+    }
+    
+    #strong-man2 .continer .ldiv h6 {
+        padding: 10px;
+        color: white;
+    }
+    
+    #strong-man2 .continer .ldiv .prog {
+        width: 420px;
+        height: 10px;
+        background-color: rgb(160, 159, 159);
+        border-radius: 15px;
+    }
+    
+    #strong-man2 .continer .ldiv .prog .one {
+        width: 350px;
+        height: 10px;
+        background-color: rgb(170, 8, 8);
+        border-radius: 15px;
+    }
+    
+    #strong-man2 .continer .ldiv .prog .two {
+        width: 400px;
+        height: 10px;
+        background-color: rgb(170, 8, 8);
+        border-radius: 15px;
+    }
+    
+    #strong-man2 .continer .ldiv .prog .three {
+        width: 280px;
+        height: 10px;
+        background-color: rgb(170, 8, 8);
+        border-radius: 15px;
+    }
+    
+    #strong-man2 .continer .ldiv .prog .four {
+        width: 150px;
+        height: 10px;
+        background-color: rgb(170, 8, 8);
+        border-radius: 15px;
+    }
+    
+    #strong-man2 .continer .ldiv h3 {
+        color: white;
+        font-size: 36px;
+    }
+    
+    #strong-man2 .continer .ldiv p {
+        color: #b7b7b7;
+        font-size: 16px;
+    }
+    
+    #Strong_man3 {
+        background-image: url(../images/weights-exercise-weightlifter-strong-athletic.jpg);
+        height: 70vh;
+        object-fit: cover;
+        background-size: cover;
+        background-repeat: no-repeat;
+        padding-top: 50px;
+        text-align: center;
+    }
+    
+    #Strong_man3 .container {
+        margin: 0 auto;
+        width: 80%;
+        color: white;
+    }
+    
+    #Strong_man3 .container h3 {
+        font-size: 45px;
+    }
+    
+    #Strong_man3 .container p {
+        margin-top: 15px;
+        font-size: 20px;
+    }
+    
+    #cards2 {
+        background-color: black;
+        color: white;
+    }
+    
+    #cards2 .continer {
+        margin: 0 auto;
+        width: 80%;
+    }
+    
+    #cards2 .continer .count {
+        text-align: center;
+    }
+    
+    #cards2 .continer .perents {
+        display: flex;
+        gap: 10px;
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+    
+    #cards2 .continer .perents div {
+        width: calc(100%/3);
+    }
+    
+    #cards2 .continer .perents div .icons {
+        filter: invert(68%) sepia(63%) saturate(548%) hue-rotate(120deg) brightness(96%) contrast(95%);
+        height: 15px;
+        width: 15px;
+    }
+    
+    #cards2 .continer .perents div .imges {
+        object-fit: cover;
+        height: 200px;
+        width: 100%;
+        border: 5px;
+    }
+    
+    #cards2 p {
+        padding-top: 15px;
+        padding-bottom: 15px;
+        font-size: 12px;
+        color: #b7b7b7;
+    }
+    
+    #cards2 a {
+        color: white;
+    }
+    
+    #row {
+        background-color: #2ec4b6;
+        padding-top: 30px;
+    }
+    
+    #row .continer {
+        margin: 0 auto;
+        height: 20vh;
+        width: 80%;
+    }
+    
+    #row .continer .updiv .btnn a {
+        color: #2ec4b6;
+    }
+    
+    #row .continer .updiv .btnn {
+        width: 150px;
+        height: 50px;
+        border: none;
+        border-radius: 10px;
+    }
+    
+    #row .continer .updiv {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    #team {
+        background-color: black;
+        color: white;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    
+    #team .container {
+        width: 80%;
+        margin: 0 auto;
+        text-align: center;
+    }
+    
+    #team .container img {
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+        display: inline-block;
+    }
+    
+    #team .container p {
+        font-size: 12px;
+        color: #b7b7b7;
+        padding-top: 15px;
+    }
+    
+    #team .container h3 {
+        padding-bottom: 15px;
+        padding-top: 15px;
+    }
+    
+    footer {
+        padding-top: 50px;
+        padding-bottom: 15px;
+        background-color: black;
+    }
+    
+    footer .continer {
+        width: 80%;
+        margin: 0 auto;
+        display: flex;
+        gap: 50px;
+    }
+    
+    footer .continer .one .top {
+        padding: 5px;
+        font-size: 12px;
+        width: 200px;
+    }
+    
+    footer .continer a {
+        color: #b7b7b7;
+        display: inline-block;
+        padding-bottom: 8px;
+    }
+    
+    footer .continer h3 {
+        color: rgb(255, 252, 252);
+    }
+    
+    footer .continer p {
+        font-size: 12px;
+        color: #b7b7b7;
+    }
+    
+    footer .continer .two p {
+        display: inline-block;
+        font-size: 12px;
+    }
+    
+    footer .continer .icons {
+        height: 15px;
+        width: 15px;
+        filter: brightness(0) invert(1);
+    }
+    
+    footer form p {
+        width: 200px;
+        padding-bottom: 10px;
+        padding-top: 20px;
+    }
+    
+    footer form input {
+        width: 100%;
+        border: none;
+        height: 30px;
+        padding-left: 15px;
+        margin-bottom: 15px;
+    }
+    
+    footer form button {
+        width: 100%;
+        height: 30px;
+        border: none;
+        background-color: #2ec4b6;
+        color: white;
+    }
+    
+    a:hover {
+        color: #2ec4b6;
+    }
